@@ -4,5 +4,5 @@
   * [Required software](https://github.com/SysBioChalmers/GECKO/wiki/Installation-and-upgrade#required-software)
   * [Easy/medium/advanced](https://github.com/SysBioChalmers/GECKO/wiki/Installation-and-upgrade#installation)
   * [Activation in MATLAB](https://github.com/SysBioChalmers/GECKO/wiki/Installation-and-upgrade#activation-in-matlab)
-* [Previous versions: GECKO 1 and 2](https://github.com/SysBioChalmers/GECKO/wiki/previous-versions-GECKO-1-and-2)
-  * [Backwards compatibility](https://github.com/SysBioChalmers/GECKO/wiki/GECKO-version-1-and-2#backwards-compatibility-with-gecko-3)
+* [Previous versions: GECKO 1 and 2](https://github.com/SysBioChalmers/GECKO/wiki/Previous-versions:-GECKO-1-and-2)
+  * [Backwards compatibility](https://github.com/SysBioChalmers/GECKO/wiki/Previous-versions:-GECKO-1-and-2#backwards-compatibility-with-gecko-3)
