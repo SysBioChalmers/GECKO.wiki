@@ -6,4 +6,3 @@
   * [Activation in MATLAB](https://github.com/SysBioChalmers/GECKO/wiki/Installation-and-upgrade#activation-in-matlab)
 * [GECKO version 1 and 2](https://github.com/SysBioChalmers/GECKO/wiki/GECKO-version-1-and-2)
   * [Backwards compatibility](https://github.com/SysBioChalmers/GECKO/wiki/GECKO-version-1-and-2#backwards-compatibility-with-gecko-3)
-  * [Citation](https://github.com/SysBioChalmers/GECKO/wiki/GECKO-version-1-and-2#citation)
