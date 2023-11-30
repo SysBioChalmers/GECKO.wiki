@@ -2,7 +2,7 @@
 
 - [MATLAB](https://www.mathworks.com/products/matlab.html) version 2019b or later, no additional MathWorks toolboxes are required
 - [RAVEN Toolbox](https://github.com/SysBioChalmers/RAVEN) 2.8.3 or later, see [installation instructions](https://github.com/SysBioChalmers/RAVEN/wiki/Installation)
-- Optional: [Gurobi Optimizer](https://www.gurobi.com/solutions/gurobi-optimizer/) solver to be used by RAVEN, see [installation instructions](https://github.com/SysBioChalmers/RAVEN/wiki/Installation#gurobi). [SoPlex](https://github.com/SysBioChalmers/RAVEN/wiki/Installation#solvers) is an open-source alternative
+- Optional: [Gurobi Optimizer](https://www.gurobi.com/solutions/gurobi-optimizer/) solver to be used by RAVEN, see [installation instructions](https://github.com/SysBioChalmers/RAVEN/wiki/Installation#gurobi). [SoPlex](https://github.com/SysBioChalmers/RAVEN/wiki/Installation#solvers) is an open-source alternative. The RAVEN default glpk solver is not recommended
 - [Docker](https://www.docker.com/) for running DLKcat, see [installation instructions](https://docs.docker.com/get-docker)
 
 ***
