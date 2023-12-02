@@ -1,4 +1,4 @@
-<img src="./GECKO.png" width="200px">
+<img src="https://raw.githubusercontent.com/SysBioChalmers/GECKO/main/GECKO.png" width="200px">
 
 ![Current version](https://badge.fury.io/gh/sysbiochalmers%2Fgecko.svg)
 [![Gitter](https://badges.gitter.im/SysBioChalmers/GECKO.svg)](https://gitter.im/SysBioChalmers/GECKO)
