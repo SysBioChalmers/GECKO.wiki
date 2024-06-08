@@ -16,6 +16,7 @@ Choose one of the three alternatives: [easy](#easy) / [medium](#medium) / [advan
 * Run [activation in MATLAB](#activation-in-matlab)
 
 > ### Upgrade GECKO after Easy installation
+> * Run `GECKOInstaller.uninstall` to remove all mentions of the GECKO folder and subfolders from the MATLAB path. This prevents potential warning messages regarding non-existing paths when opening MATLAB anew
 > * In the Home tab, click on Help > Check for Updates
 > * Click on the Update button for GECKO Toolbox
 > * If GECKO Toolbox is not mentioned among the Updates, it might help to restart MATLAB
@@ -26,8 +27,8 @@ Choose one of the three alternatives: [easy](#easy) / [medium](#medium) / [advan
 * Extract the ZIP file to your favourite directory
 * Run [activation in MATLAB](#activation-in-matlab)
 
-> ### Upgrade GECKO after Medium installation 
-> * Optional: run `pathtool` to remove all mentions of the GECKO folder and subfolders from the MATLAB path, and click `Save`. This prevents potential warning messages regarding non-existing paths when opening MATLAB anew
+> ### Upgrade GECKO after Medium installation
+> * Run `GECKOInstaller.uninstall` to remove all mentions of the GECKO folder and subfolders from the MATLAB path. This prevents potential warning messages regarding non-existing paths when opening MATLAB anew
 > * Close MATLAB
 > * First delete the complete `GECKO` folder from your computer
 > * Download the latest [release](https://github.com/SysBioChalmers/GECKO/releases) of the GECKO Toolbox
@@ -43,6 +44,7 @@ git clone --depth=1 https://github.com/SysBioChalmers/GECKO .git
 * Run [activation in MATLAB](#activation-in-matlab)
 
 > ### Upgrade GECKO after Advanced installation
+> * Run `GECKOInstaller.uninstall` to remove all mentions of the GECKO folder and subfolders from the MATLAB path. This prevents potential warning messages regarding non-existing paths when opening MATLAB anew
 > * Close MATLAB
 > * Through your usual git routines, pull and checkout the latest commit on the `main` branch
 > * Run [activation in MATLAB](#activation-in-matlab)
