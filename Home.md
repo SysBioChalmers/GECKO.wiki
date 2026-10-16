@@ -1,3 +1,5 @@
+> This wiki describes GECKO 3.x. Documentation for GECKO 4: https://gecko-docs.readthedocs.io
+
 <img src="https://raw.githubusercontent.com/SysBioChalmers/GECKO/main/GECKO.png" width="200px">
 
 [![Current version](https://badge.fury.io/gh/sysbiochalmers%2Fgecko.svg)](https://github.com/SysBioChalmers/GECKO/releases)

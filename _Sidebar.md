@@ -1,3 +1,5 @@
+> This wiki describes GECKO 3.x. Documentation for GECKO 4: https://gecko-docs.readthedocs.io
+
 * [Home](https://github.com/SysBioChalmers/GECKO/wiki)
   * [Citation](https://github.com/SysBioChalmers/GECKO/wiki#cite-us)
 * [Installation and upgrade](https://github.com/SysBioChalmers/GECKO/wiki/Installation-and-upgrade)
